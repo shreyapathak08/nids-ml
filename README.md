@@ -117,18 +117,4 @@ df = pd.read_csv('KDDTrain+.csv', names=col_names)
 
 ---
 
-## Resume Bullet Points
-
-> ✅ Built a Network Intrusion Detection System using **Random Forest** on NSL-KDD benchmark achieving **98.8% F1-Score**
->
-> ✅ Addressed severe class imbalance (U2R: 4% of data) using **SMOTE**, improving minority class recall by ~40%
->
-> ✅ Performed **feature engineering** on 30 network traffic attributes including protocol encoding, service flags, and connection statistics
->
-> ✅ Compared 3 ML classifiers (**Logistic Regression, Decision Tree, Random Forest**) using Precision, Recall, and weighted F1
-
----
-
-## License
-
 MIT — free to use, fork, and build on.
